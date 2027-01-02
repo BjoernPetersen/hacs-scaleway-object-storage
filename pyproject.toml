@@ -13,7 +13,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "homeassistant==2026.10.4",
+    "homeassistant==2026.12.4",
     "mypy ==2.5.0",
     "pytest ==9.2.0",
     "pytest-asyncio==1.5.0",
